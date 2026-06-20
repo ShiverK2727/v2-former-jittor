@@ -12,7 +12,7 @@ env/
 *.pth
 *.pt
 *.ckpt
-checkpoints/
-runs/
-outputs/
-data/
+/checkpoints/
+/runs/
+/outputs/
+/data/
